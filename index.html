@@ -285,8 +285,10 @@ footer{text-align:center;padding:44px 16px;color:var(--muted);font-size:.75rem;b
   ul.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ul.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
 
   // unveil on scroll
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  // position check, because a fully clipped element never counts as intersecting
+  let els=[...document.querySelectorAll('.reveal')];
+  const show=()=>{els=els.filter(el=>{const r=el.getBoundingClientRect();if(r.top>innerHeight-Math.min(r.height*.12,80))return true;el.classList.add('in');return false})};
+  addEventListener('scroll',show,{passive:true});addEventListener('resize',show);show();
 })();
 </script>
 </body>
