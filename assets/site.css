@@ -62,6 +62,7 @@ section{scroll-margin-top:1rem}
 .list{list-style:none;border-top:2px solid var(--ink)}
 .list li{display:grid;grid-template-columns:15rem minmax(0,1fr) 12.5rem;gap:.4rem 2rem;padding-block:1.5rem;border-bottom:1px solid var(--line)}
 .list li:last-child{border-bottom:2px solid var(--ink)}
+.list h3{font-family:var(--body);font-weight:700;font-size:1.15rem;line-height:1.6}
 .list a{display:inline-flex;align-items:center;min-height:44px}
 .state{font-weight:700;line-height:1.6}
 .state.quiet{font-weight:400;color:var(--soft)}
