@@ -102,6 +102,7 @@ footer .wrap{padding-block:1.75rem;color:var(--soft);font-size:.95rem}
 .does{padding-bottom:clamp(3.5rem,7vw,6rem)}
 .does dl{margin-top:1.75rem;border-top:2px solid var(--ink)}
 .does dl div{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:.2rem 2rem;padding-block:1.1rem;border-bottom:1px solid var(--line)}
+.does dl div:last-child{border-bottom:0}
 .does dt{font-weight:700}
 
 @media (max-width:820px){
