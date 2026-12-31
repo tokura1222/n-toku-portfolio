@@ -8,7 +8,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--cream);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.85}
-img,video{display:block;max-width:100%}
+img,video{display:block;max-width:100%;height:auto}
 a{color:var(--green);text-underline-offset:.25em}
 a:hover{color:var(--ink)}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
